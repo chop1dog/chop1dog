@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+- 🔭 I’m currently working on next gen skillset Power Platforms for legacy and future state IT interoperability and integration.
+- 🌱 I’m currently learning Power Platforms and CoPilot also learning many other things PowerFX, Win Ser 2025, CCNA, CISSP, CISM, et.
+- 👯 I’m looking to collaborate on Power Platform integration and implementations to make business operations more automated with IT.
+- 🤔 I’m looking for help with mastering Project Management
+- 💬 Ask me about legacy IT, Cloud Platform and Infrastructure, etc.
+- 📫 How to reach me: 
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
 <!--
 **chop1dog/chop1dog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
